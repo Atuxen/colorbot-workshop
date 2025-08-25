@@ -124,8 +124,8 @@ class SilicoPumpController:
         if not changing_target:
             # Append color mixture and measurement data to the log file
             write_to_logfile(
-                col_list,
-                mixed_color_with_noise,
+                np.round(col_list, 2),
+                np.round(mixed_color_with_noise,2),
                 self.target_mixture,
                 self.target_color,
                 self.log_file,

@@ -188,7 +188,7 @@ def visualize_candidates(data_df):
     mixture_size = 3000
     measured_size = 2000
 
-    fig, ax = plt.subplots(figsize=(14, 10))
+    fig, ax = plt.subplots(figsize=(14, 6))
 
     for i in range(len(data_df)):
         draw_pie(
@@ -198,7 +198,7 @@ def visualize_candidates(data_df):
             mixture_size,
             fill_color=None,
             ax=ax,
-        )  # Mixture
+        )  # Mixture    
         draw_pie(
             [1.0],
             i + 1,
@@ -219,6 +219,6 @@ def visualize_candidates(data_df):
     plt.xlim(0, len(data_df) + 1)
     plt.ylim(data_df.score.min() - 8, data_df.score.max() + 8)
 
-    plt.xlabel("Test #")
-    plt.ylabel("Score")
+    plt.xlabel("Measurement")
+    plt.ylabel("Objective function score")
     plt.show()
