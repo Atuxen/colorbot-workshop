@@ -13,7 +13,7 @@ from .mqtt_utils import HiveMQ
 import threading, json, time
 from queue import Queue, Empty
 from pathlib import Path
-from secrets_mqtt import MQTT_CLASS
+from pump_controller.secrets_mqtt import MQTT_CLASS
 import uuid
 import sys
 import paho.mqtt.client as mqtt
